@@ -17,4 +17,4 @@
 
 Welcome to the tech-writing wiki!
 
-[tiera.talley@michelin.com][mailto:tiera.talley@michelin.com]
+[tiera.talley@michelin.com](mailto:tiera.talley@michelin.com)
