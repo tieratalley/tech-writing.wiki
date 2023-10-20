@@ -1,6 +1,7 @@
 # Heading 1
 ## Heading 2
 ### Heading 3
+![image](https://github.com/tieratalley/tech-writing/assets/148131718/a32dad17-beca-4c19-bf93-0a311da73265)
 
 | col1 | col2| col3 |
 --- | --- | ---
